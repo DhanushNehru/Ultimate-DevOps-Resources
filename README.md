@@ -89,6 +89,7 @@ Before you contribute, please review our [CONTRIBUTING](https://github.com/Dhanu
 - [Git](https://git-scm.com/)
 - [Jenkins](https://www.jenkins.io/)
 - [Radar](https://github.com/skyhook-io/radar) - Open-source Kubernetes UI with topology visualization and a built-in MCP server for AI agents.
+- [Keploy](https://keploy.io/) - Open-source API regression testing tool that records API traffic and generates test cases and dependency mocks.
 
 ## Free YouTube Resources
 
