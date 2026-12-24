@@ -89,6 +89,7 @@ Before you contribute, please review our [CONTRIBUTING](https://github.com/Dhanu
 - [Git](https://git-scm.com/)
 - [Jenkins](https://www.jenkins.io/)
 - [Radar](https://github.com/skyhook-io/radar) - Open-source Kubernetes UI with topology visualization and a built-in MCP server for AI agents.
+- [Version Dude support dates](https://versiondude.net/support) - Free lookup of supported versions and end-of-life dates for 30 runtimes, databases and distros (Node.js, Python, PostgreSQL, Ubuntu, Kubernetes...), useful before planning an upgrade.
 
 ## Free YouTube Resources
 
