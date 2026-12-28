@@ -90,6 +90,7 @@ Before you contribute, please review our [CONTRIBUTING](https://github.com/Dhanu
 - [Jenkins](https://www.jenkins.io/)
 - [Radar](https://github.com/skyhook-io/radar) - Open-source Kubernetes UI with topology visualization and a built-in MCP server for AI agents.
 - [Keploy](https://keploy.io/) - Open-source API regression testing tool that records API traffic and generates test cases and dependency mocks.
+- [Zipline](https://zipline.fast/) - Hosted Linux runners for GitHub Actions, billed by the millisecond at $0.001 per vCPU-minute.
 
 ## Free YouTube Resources
 
